@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVP Bank Fraud Detection System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">🏦 Fraud Guard</h1>
+                <p class="subtitle">AI-Powered Financial Document Fraud Detection</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="upload-card">
+                    <h2>Upload Document for Analysis</h2>
+                    <p class="upload-description">
+                        Upload bank statements, salary slips, or loan documents for comprehensive fraud detection analysis.
+                    </p>
+                    
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-icon">📄</div>
+                        <h3>Drop your document here</h3>
+                        <p>or <label for="fileInput" class="link">click to browse</label></p>
+                        <p class="file-types">Supported: PDF, JPG, PNG, TIFF, BMP (Max 16MB)</p>
+                    </div>
+                    
+                    <input type="file" id="fileInput" accept=".pdf,.jpg,.jpeg,.png,.tiff,.bmp" hidden>
+                    
+                    <div id="uploadProgress" class="upload-progress hidden">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <p id="progressText">Uploading...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analysis Results Section -->
+            <section id="resultsSection" class="results-section hidden">
+                <div class="results-card">
+                    <h2>Fraud Analysis Report</h2>
+                    
+                    <!-- Risk Score Card -->
+                    <div id="riskScoreCard" class="risk-score-card">
+                        <!-- Populated by JavaScript -->
+                    </div>
+
+                    <!-- Risk Details -->
+                    <div class="analysis-details">
+                        <!-- Fraud Risk Level -->
+                        <div class="detail-item">
+                            <h3>Fraud Risk Level</h3>
+                            <p id="fraudRiskLevel" class="risk-badge"></p>
+                        </div>
+
+                        <!-- Authenticity Score -->
+                        <div class="detail-item">
+                            <h3>Document Authenticity</h3>
+                            <div class="authenticity-bar">
+                                <div id="authenticityBar" class="authenticity-fill"></div>
+                            </div>
+                            <p id="authenticityScore"></p>
+                        </div>
+
+                        <!-- Recommended Action -->
+                        <div class="detail-item">
+                            <h3>Recommended Action</h3>
+                            <p id="recommendedAction" class="action-badge"></p>
+                        </div>
+                    </div>
+
+                    <!-- Detailed Findings -->
+                    <div class="findings-section">
+                        <h3>Detailed Findings</h3>
+
+                        <!-- Technical Forensic Flags -->
+                        <div id="technicalFlags" class="finding-group hidden">
+                            <h4>🔬 Technical Forensic Flags</h4>
+                            <ul id="technicalFlagsList"></ul>
+                        </div>
+
+                        <!-- Behavioral Flags -->
+                        <div id="behavioralFlags" class="finding-group hidden">
+                            <h4>📊 Behavioral Transaction Flags</h4>
+                            <ul id="behavioralFlagsList"></ul>
+                        </div>
+
+                        <!-- Structural Inconsistencies -->
+                        <div id="structuralIssues" class="finding-group hidden">
+                            <h4>⚠️ Structural Inconsistencies</h4>
+                            <ul id="structuralIssuesList"></ul>
+                        </div>
+
+                        <!-- Digital Editing -->
+                        <div id="editingDetected" class="finding-group hidden" style="border-left: 4px solid #e74c3c;">
+                            <h4 style="color: #e74c3c;">🖼️ Digital Editing Detected</h4>
+                            <p>The document shows signs of digital editing or manipulation.</p>
+                        </div>
+
+                        <!-- Transaction Anomalies -->
+                        <div id="transactionAnomalies" class="finding-group hidden" style="border-left: 4px solid #f39c12;">
+                            <h4 style="color: #f39c12;">📈 Transaction Anomalies</h4>
+                            <p>Unusual financial behavior detected in transaction patterns.</p>
+                        </div>
+                    </div>
+
+                    <!-- Summary Assessment -->
+                    <div class="summary-card">
+                        <h3>Summary Assessment</h3>
+                        <p id="summary"></p>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button onclick="resetAnalysis()" class="btn btn-secondary">Analyze Another Document</button>
+                        <button onclick="downloadReport()" class="btn btn-primary">Download Report</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Information Section -->
+            <section class="info-section">
+                <h2>How It Works</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>📄 Document Extraction</h3>
+                        <p>Analyzes document metadata, creation date, and software history for signs of tampering.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🔍 Forensic Analysis</h3>
+                        <p>Detects digital manipulation, layering patterns, and image compression artifacts.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>📊 Transaction Analysis</h3>
+                        <p>Identifies suspicious financial behavior and anomalous transaction patterns.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🎯 Risk Scoring</h3>
+                        <p>Generates comprehensive fraud risk assessment with detailed findings and recommendations.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 MVP Bank Fraud Detection System | For authorized use only</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

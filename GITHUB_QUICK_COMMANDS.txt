@@ -1,0 +1,239 @@
+⚡ GITHUB QUICK START - COPY/PASTE COMMANDS
+==============================================
+
+Follow these exact steps in PowerShell:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 1: Install Git (if needed)
+
+Download from: https://git-scm.com/download/win
+→ Run installer
+→ Use default settings
+→ Restart PowerShell
+
+Verify:
+git --version
+
+Should show: git version 2.x.x
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 2: Configure Git
+
+Replace YOUR_NAME and YOUR_EMAIL:
+
+git config --global user.name "YOUR_NAME"
+git config --global user.email "YOUR_EMAIL"
+
+Example:
+git config --global user.name "Alok Sharma"
+git config --global user.email "alok@gmail.com"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 3: Create GitHub Repo
+
+Go to: https://github.com/new
+Fill in:
+  Repository name: mvp-bank-fraud
+  Description: AI-powered fraud detection for financial documents
+  Visibility: Public
+  
+Click: Create repository
+
+✅ Do NOT initialize with README (we have one)
+✅ Do NOT add .gitignore (we have one)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 4: Navigate to Project
+
+cd "C:\Users\alok sharma\Desktop\mvp-bank-fraud"
+
+Verify you're in right place:
+ls    (should show: backend, frontend, README.md, etc)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 5: Initialize Git
+
+git init
+
+Should show:
+Initialized empty Git repository in C:\Users\...\mvp-bank-fraud\.git
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 6: Check What Will Be Added
+
+git status
+
+Should show lots of files:
+README.md
+backend/app.py
+backend/config.py
+backend/requirements.txt
+etc...
+
+Should NOT show:
+❌ backend/venv/ files
+❌ __pycache__/
+❌ *.pyc
+
+If venv is showing → delete venv folder!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 7: Add All Files
+
+git add .
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 8: Verify Files Added
+
+git status
+
+Should show:
+On branch master
+Changes to be committed:
+  new file: ...
+  new file: ...
+
+All green! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 9: Create Commit
+
+Copy-paste EXACTLY:
+
+git commit -m "Initial commit: MVP Bank Fraud Detection System
+
+- Backend: Flask API with fraud detection engine
+- Frontend: Beautiful web UI for analysis
+- Features: File forensics, metadata extraction, transaction analysis
+- Docs: Complete setup and usage guides"
+
+(This is a multi-line message - all ok! Press Enter after closing quote)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 10: Rename Branch to Main
+
+git branch -M main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 11: Add GitHub as Remote
+
+Replace YOUR_USERNAME with your actual GitHub username:
+
+git remote add origin https://github.com/YOUR_USERNAME/mvp-bank-fraud.git
+
+Example:
+git remote add origin https://github.com/aloksharma/mvp-bank-fraud.git
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STEP 12: Push to GitHub
+
+git push -u origin main
+
+First time might ask for authentication:
+
+OPTION A: Personal Access Token
+1. Go: https://github.com/settings/tokens
+2. Click: Generate new token (classic)
+3. Select scope: repo, read:user
+4. Generate and copy token
+5. Paste when PowerShell asks
+6. Done!
+
+OPTION B: First Time Sign In
+→ Browser might open
+→ Authorize and continue
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ SUCCESS! 🎉
+
+You'll see:
+Enumerating objects: 25, done.
+Counting objects: 100% (25/25), done.
+Delta compression using up to X threads
+Compressing objects: 100% (18/18), done.
+Writing objects: 100% (25/25), X.XX MiB
+...
+To https://github.com/YOUR_USERNAME/mvp-bank-fraud.git
+ * [new branch]      main -> main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ VERIFY ON GITHUB
+
+1. Go to: https://github.com/YOUR_USERNAME/mvp-bank-fraud
+2. See all your files? ✅
+3. README showing? ✅
+4. Green "Code" button? ✅
+
+PERFECT! 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📤 SHARE YOUR LINK
+
+Send this to your friend:
+https://github.com/YOUR_USERNAME/mvp-bank-fraud
+
+They can:
+- Clone it
+- Download ZIP
+- Star it
+- See your code!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMMON ISSUES & FIXES:
+
+❌ "git: command not found"
+→ Install git-scm.com/download/win
+→ Restart PowerShell
+
+❌ "fatal: not a git repository"
+→ You're not in the right folder
+→ Run: cd "C:\Users\alok sharma\Desktop\mvp-bank-fraud"
+→ Run: git init
+
+❌ "Updates were rejected because the tip is behind"
+→ Run: git pull origin main first
+→ Then: git push origin main
+
+❌ "failed to authenticate"
+→ Use Personal Access Token (see Step 12)
+→ Don't use password
+
+❌ "venv/ folder included" (GitHub says 500MB upload)
+→ Delete backend/venv/ folder
+→ Run: git rm -r --cached backend/venv
+→ Run: git commit -m "Remove venv folder"
+→ Run: git push origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NEED HELP?
+
+Full guide: See GITHUB_SETUP_GUIDE.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YOU'RE ON GITHUB! 🎉
+
+Your MVP is now:
+✅ In the cloud
+✅ Version controlled
+✅ Shareable with world
+✅ Professional quality
+
+NICE WORK! 🚀
